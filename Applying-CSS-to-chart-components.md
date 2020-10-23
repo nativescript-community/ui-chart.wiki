@@ -48,7 +48,7 @@ Then, we get the values of those variables programmatically.
 ```
 export function onLineChartLoaded(args) {
     const chart = args.object as LineChart;
-    chart.getXAxis().setTextColor(chart.style.getCssVariable('--axis-text-color'));
+    chart.getXAxis().setTextColor(**chart.style.getCssVariable('--axis-text-color')**);
 
     const data = new Array(500).fill(0).map((v, i) => ({
         index: i,
