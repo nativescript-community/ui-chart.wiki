@@ -1,4 +1,4 @@
-As a matter of fact, ui-chart plugin renders charts onto a CanvasView. Any further additions to the char are simple drawn on it.
+As a matter of fact, ui-chart plugin renders charts onto a CanvasView. Any additional components are simply drawn on it.
 As a view, chart can be styled in terms of background color and dimensions, but this may be limiting when it comes to styling things like axis, labels, and legends using CSS.
 
 Fortunately, we have a solution for you.
