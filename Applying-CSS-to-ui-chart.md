@@ -6,26 +6,26 @@ Fortunately, we have a solution for you.
 This block of code is an example of setting styling programmatically.
 
 ## main-page.ts
-`export function onLineChartLoaded(args) {`
-    `const chart = args.object as LineChart;`
-    `chart.getXAxis().setTextColor('red');`
+`export function onLineChartLoaded(args) {
+    const chart = args.object as LineChart;
+    chart.getXAxis().setTextColor('red');
 
-    `const data = new Array(500).fill(0).map((v, i) => ({`
-        `index: i,`
-        `value: Math.random() * 1,`
-    `}));`
+    const data = new Array(500).fill(0).map((v, i) => ({
+        index: i,
+        value: Math.random() * 1,
+    }));
 
-    `const sets = [];`
-    `const set = new LineDataSet(data, 'Legend Label', 'index', 'value');`
-    `set.setColor('blue');`
-    `sets.push(set);`
+    const sets = [];
+    const set = new LineDataSet(data, 'Legend Label', 'index', 'value');
+    set.setColor('blue');
+    sets.push(set);
 
-    `// Create a data object with the data sets`
-    `const ld = new LineData(sets);`
+    // Create a data object with the data sets
+    const ld = new LineData(sets);
 
-    `// Set data`
-    `chart.setData(ld);`
-`}`
+    // Set data
+    chart.setData(ld);
+}`
 
 But what do I do if I want to develop a certain CSS theme?
 Thanks to NativeScript, there is an alternative to make use of CSS styling even if certain components can't be directly styled.
