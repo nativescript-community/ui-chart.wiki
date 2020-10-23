@@ -1,6 +1,5 @@
-As a matter of fact, ui-chart plugin render charts onto a CanvasView. Any further additions to the char are simple drawn on it.
-This may be limiting when it comes to styling things like axis, labels, and legends using CSS.
-It's also possible to implement CSS styling, but properties are quite many and this may also be an overhead.
+As a matter of fact, ui-chart plugin renders charts onto a CanvasView. Any further additions to the char are simple drawn on it.
+As a view, chart can be styled in terms of background color and dimensions, but this may be limiting when it comes to styling things like axis, labels, and legends using CSS.
 
 Fortunately, we have a solution for you.
 This block of code is an example of setting styling programmatically.
