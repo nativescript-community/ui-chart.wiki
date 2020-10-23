@@ -32,6 +32,8 @@ But what do I do if I want to develop a certain CSS theme?
 Thanks to NativeScript, there is an alternative to make use of CSS styling even if certain components can't be directly styled.
 We'll style the code I posted earlier using method 'getCssVariable' from Style class.
 
+First of all, we declare CSS variables to chart style scope.
+
 ## main-page.css
 ```
 #line-chart {
@@ -39,6 +41,8 @@ We'll style the code I posted earlier using method 'getCssVariable' from Style c
     --data-set-color: blue;
 }
 ```
+
+Then, we get the values of those variables programmatically.
 
 ## main-page.ts
 ```
